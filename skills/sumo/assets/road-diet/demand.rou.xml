@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic demand in vehicles per hour, with exponential (Poisson) arrivals. The same file drives both designs. -->
+<routes>
+    <vType id="car" vClass="passenger" speedDev="0.1"/>
+    <flow id="eastbound" type="car" from="W_J1" to="J3_E" begin="0" end="4200" period="exp(0.15278)"/>
+    <flow id="westbound" type="car" from="E_J3" to="J1_W" begin="0" end="4200" period="exp(0.15278)"/>
+    <flow id="ns1" type="car" from="N1_J1" to="J1_S1" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="sn1" type="car" from="S1_J1" to="J1_N1" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="n1_east" type="car" from="N1_J1" to="J3_E" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="s1_west" type="car" from="S1_J1" to="J1_W" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="west_n1" type="car" from="W_J1" to="J1_N1" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="east_s1" type="car" from="E_J3" to="J1_S1" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="ns2" type="car" from="N2_J2" to="J2_S2" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="sn2" type="car" from="S2_J2" to="J2_N2" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="n2_east" type="car" from="N2_J2" to="J3_E" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="s2_west" type="car" from="S2_J2" to="J1_W" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="west_n2" type="car" from="W_J1" to="J2_N2" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="east_s2" type="car" from="E_J3" to="J2_S2" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="ns3" type="car" from="N3_J3" to="J3_S3" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="sn3" type="car" from="S3_J3" to="J3_N3" begin="0" end="4200" period="exp(0.02222)"/>
+    <flow id="n3_east" type="car" from="N3_J3" to="J3_E" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="s3_west" type="car" from="S3_J3" to="J1_W" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="west_n3" type="car" from="W_J1" to="J3_N3" begin="0" end="4200" period="exp(0.01111)"/>
+    <flow id="east_s3" type="car" from="E_J3" to="J3_S3" begin="0" end="4200" period="exp(0.01111)"/>
+</routes>

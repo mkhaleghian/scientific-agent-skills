@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic corridor: three signals, 300 m apart. Not a real street. -->
+<nodes>
+    <node id="W" x="0" y="0" type="priority"/>
+    <node id="J1" x="400" y="0" type="traffic_light"/>
+    <node id="J2" x="700" y="0" type="traffic_light"/>
+    <node id="J3" x="1000" y="0" type="traffic_light"/>
+    <node id="E" x="1400" y="0" type="priority"/>
+    <node id="N1" x="400" y="250" type="priority"/>
+    <node id="S1" x="400" y="-250" type="priority"/>
+    <node id="N2" x="700" y="250" type="priority"/>
+    <node id="S2" x="700" y="-250" type="priority"/>
+    <node id="N3" x="1000" y="250" type="priority"/>
+    <node id="S3" x="1000" y="-250" type="priority"/>
+</nodes>

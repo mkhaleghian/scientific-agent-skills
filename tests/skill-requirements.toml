@@ -299,6 +299,9 @@ packages = ["pymoo==0.6.2", "joblib", "optuna", "matplotlib", "numpy", "dill"]
 [skills.simpy]
 packages = ["simpy==4.1.2"]
 
+[skills.sumo]
+packages = ["eclipse-sumo==1.29.0.1"]
+
 [skills.aeon]
 python = "3.13"
 packages = ["aeon==1.6.0", "stumpy==1.14.1", "matplotlib", "numpy", "scikit-learn"]

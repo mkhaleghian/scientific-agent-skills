@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Road diet: one through lane per direction plus a 60 m left-turn lane at each signal. -->
+<edges>
+    <edge id="W_J1" from="W" to="J1" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J1_J2" from="J1" to="J2" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J2_J3" from="J2" to="J3" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J3_E" from="J3" to="E" numLanes="1" speed="13.41" priority="3"/>
+    <edge id="E_J3" from="E" to="J3" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J3_J2" from="J3" to="J2" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J2_J1" from="J2" to="J1" numLanes="1" speed="13.41" priority="3">
+        <split pos="-60" lanes="0 1"/>
+    </edge>
+    <edge id="J1_W" from="J1" to="W" numLanes="1" speed="13.41" priority="3"/>
+    <edge id="N1_J1" from="N1" to="J1" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J1_N1" from="J1" to="N1" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="S1_J1" from="S1" to="J1" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J1_S1" from="J1" to="S1" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="N2_J2" from="N2" to="J2" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J2_N2" from="J2" to="N2" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="S2_J2" from="S2" to="J2" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J2_S2" from="J2" to="S2" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="N3_J3" from="N3" to="J3" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J3_N3" from="J3" to="N3" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="S3_J3" from="S3" to="J3" numLanes="1" speed="11.18" priority="2"/>
+    <edge id="J3_S3" from="J3" to="S3" numLanes="1" speed="11.18" priority="2"/>
+</edges>
