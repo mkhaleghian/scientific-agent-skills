@@ -15,9 +15,20 @@
 [![YouTube](https://img.shields.io/badge/YouTube-K--Dense_Inc.-FF0000?logo=youtube)](https://www.youtube.com/@K-Dense-Inc)
 [![Reddit](https://img.shields.io/badge/Reddit-u%2F--k--dense---FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/user/-k-dense-/)
 
-## How to use this in Claude Code
-
 *This is [Mehdi Khaleghian](https://github.com/mkhaleghian)'s copy of [K-Dense's Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills).*
+
+## What I added: SUMO traffic simulation
+
+The [SUMO skill](skills/sumo/SKILL.md) helps Claude Code build, run, and compare road traffic simulations with [Eclipse SUMO](https://eclipse.dev/sumo/), an open-source traffic simulator. Use it for road diets, signal timing, and corridor or intersection studies.
+
+- Runs each street design over several random seeds and compares the designs seed by seed
+- Reports delay, queue length, and travel time, and counts vehicles that never finished
+- Checks the signal plans, which can change the result more than the street design does
+- Includes a small made-up road diet example, tested with SUMO 1.29.0
+
+To install it, follow the steps below and use `sumo` in place of `networkx`. This is an independent project, not part of Eclipse SUMO.
+
+## How to use this in Claude Code
 
 A skill is a folder of instructions that teaches Claude Code how to do one kind of scientific work. You need [Claude Code](https://code.claude.com/docs/en/overview), Git and [uv](#installing-uv). On Windows, run these commands in WSL2.
 
@@ -181,6 +192,7 @@ Each skill records its own compatibility requirements and validation scope. Chec
 
 ## 📋 Table of Contents
 
+- [What I Added: SUMO Traffic Simulation](#what-i-added-sumo-traffic-simulation)
 - [How to Use This in Claude Code](#how-to-use-this-in-claude-code)
 - [What's Included](#-whats-included)
 - [What's New in 2.72.0](#whats-new-in-2720)
