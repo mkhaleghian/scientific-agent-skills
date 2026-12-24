@@ -15,6 +15,70 @@
 [![YouTube](https://img.shields.io/badge/YouTube-K--Dense_Inc.-FF0000?logo=youtube)](https://www.youtube.com/@K-Dense-Inc)
 [![Reddit](https://img.shields.io/badge/Reddit-u%2F--k--dense---FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/user/-k-dense-/)
 
+## How to use this in Claude Code
+
+*This is [Mehdi Khaleghian](https://github.com/mkhaleghian)'s copy of [K-Dense's Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills).*
+
+A skill is a folder of instructions that teaches Claude Code how to do one kind of scientific work. You need [Claude Code](https://code.claude.com/docs/en/overview), Git and [uv](#installing-uv). On Windows, run these commands in WSL2.
+
+**1. Download the skills**
+
+```bash
+git clone https://github.com/mkhaleghian/scientific-agent-skills.git
+cd scientific-agent-skills
+```
+
+**2. Install the skills you want**
+
+Copy a skill into your personal skills folder to use it in every project. This example installs `networkx`; the other names are in the [`skills/`](skills) folder.
+
+```bash
+mkdir -p ~/.claude/skills
+cp -r skills/networkx ~/.claude/skills/
+```
+
+To use a skill in one project only, copy it into that project's `.claude/skills/` folder instead.
+
+**3. Start Claude Code in your own project**
+
+```bash
+cd /path/to/your-project
+claude
+```
+
+**4. Ask for what you need**
+
+Claude picks the right skill from your request:
+
+```text
+Build a graph from edges.csv and find the most central nodes.
+```
+
+You can also call a skill by name:
+
+```text
+/networkx Find the shortest path between A and B in edges.csv
+```
+
+**Try all the skills at once**
+
+This loads the whole collection for one session, without copying anything:
+
+```bash
+claude --plugin-dir /path/to/scientific-agent-skills
+```
+
+Skill names then start with the collection name, as in `/scientific-agent-skills:networkx`. Loading everything uses more of Claude's context, so for daily work install only the skills you need.
+
+**Good to know**
+
+- Opening Claude Code inside this repository does not load the skills. Install them first, as in step 2.
+- Installing a skill does not install the Python packages it uses. Claude can set those up with `uv` when it needs them.
+- To update, run `git pull` in this folder and copy the skill again.
+- Read a skill before you install it, because skills can run code on your computer. See the [Security Disclaimer](#%EF%B8%8F-security-disclaimer).
+
+---
+
 > **🔔 Claude Scientific Skills is now Scientific Agent Skills.** Same skills, broader compatibility — now works with any AI agent that supports the open [Agent Skills](https://agentskills.io/) standard, not just Claude.
 
 > **New: [K-Dense BYOK](https://github.com/K-Dense-AI/k-dense-byok)** — A free, open-source AI co-scientist that runs on your desktop, powered by Scientific Agent Skills. Bring your own API keys, pick from 40+ models, and get a full research workspace with web search, file handling, 100+ scientific databases, and access to all 177 skills in this repo. Your data stays on your computer, and you can optionally scale to cloud compute via [Modal](https://modal.com/) for heavy workloads. [Get started here.](https://github.com/K-Dense-AI/k-dense-byok)
@@ -117,6 +181,7 @@ Each skill records its own compatibility requirements and validation scope. Chec
 
 ## 📋 Table of Contents
 
+- [How to Use This in Claude Code](#how-to-use-this-in-claude-code)
 - [What's Included](#-whats-included)
 - [What's New in 2.72.0](#whats-new-in-2720)
 - [Recently Added Workflows](#recently-added-workflows)
